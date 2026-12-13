@@ -23,6 +23,16 @@ Module 6 this file is a prompt library built from your own questions.
 
 ### 1.
 
+Pryia was my predecessor ?
+
 ### 2.
 
+* What is written down about how things work?
+
 ### 3.
+
+here "Marcus's open question: in the 4.2 comments he asks whether the change was meant to cover responders who've been turning jobs down. He says the config doesn't treat them differently, and nobody in the thread has answered." are you suggesting that even though the claude.md file suggests that release 4.2 was supposed to cover a lower rank for responders not responding that is not happenig after all and may be badly documented ?ç
+
+### 4.
+
+is there any evidence on any Rook docs that answers Marcus question or will I need to look into the code to make sure ?
